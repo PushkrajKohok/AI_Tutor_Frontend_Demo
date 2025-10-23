@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mathematics",
+    "name": "Maths",
+    "topics": ["Algebra", "Geometry", "Calculus", "Statistics", "Trigonometry"]
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "topics": ["Physics", "Chemistry", "Biology", "Earth Science", "Environmental Science"]
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "topics": ["World History", "US History", "Ancient Civilizations", "Modern History", "Political History"]
+  },
+  {
+    "id": "english",
+    "name": "English",
+    "topics": ["Literature", "Grammar", "Writing", "Reading Comprehension", "Poetry"]
+  },
+  {
+    "id": "computer",
+    "name": "CS",
+    "topics": ["Programming", "Data Structures", "Algorithms", "Web Development", "Database Design"]
+  }
+]
